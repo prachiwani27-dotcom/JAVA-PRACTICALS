@@ -2,7 +2,7 @@
 
 ## Student Information
 
-- **Name:**Prachi Ajay Wani
+- **Name:** Prachi Ajay Wani
 - **Roll Number:** CO2555
 - **Course:** B.Tech Computer Engineering
 - **Year:** Second Year (S.Y.)
